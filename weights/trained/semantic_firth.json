@@ -1,0 +1,56 @@
+{
+  "model": "Semantic_Firth",
+  "method": "Firth penalized multivariable logistic regression (logistf, pl=TRUE)",
+  "screening_rule": "Univariable Firth P < 0.05 on training cohort",
+  "formula": "P(IFI) = 1 / (1 + exp(-(intercept + sum(beta_i * x_i))))",
+  "threshold": 0.446428571428571,
+  "features": [
+    "Cholestasis",
+    "Focal liver lesion"
+  ],
+  "feature_coding": {
+    "Cholestasis": {
+      "No": 0,
+      "Yes": 1
+    },
+    "Focal liver lesion": {
+      "No": 0,
+      "Yes": 1
+    }
+  },
+  "coefficients": {
+    "(Intercept)": {
+      "feature": "Intercept",
+      "reference": null,
+      "comparison": null,
+      "beta": -1.84582669049831,
+      "se": 0.878595302430609,
+      "odds_ratio": 0.157894736842108,
+      "ci95_lower": 0.0169372731986429,
+      "ci95_upper": 0.683889504387592,
+      "p_value": 0.0108697911117546
+    },
+    "cholestasis": {
+      "feature": "Cholestasis",
+      "reference": "No",
+      "comparison": "Yes",
+      "beta": 1.63071531088137,
+      "se": 0.957311774735522,
+      "odds_ratio": 5.10752688172035,
+      "ci95_lower": 0.964768300257555,
+      "ci95_upper": 52.3083717818592,
+      "p_value": 0.0556180295148561
+    },
+    "focal_liver_lesion": {
+      "feature": "Focal liver lesion",
+      "reference": "No",
+      "comparison": "Yes",
+      "beta": 0.962325781447166,
+      "se": 0.687023659435765,
+      "odds_ratio": 2.61777777777778,
+      "ci95_lower": 0.70622343739488,
+      "ci95_upper": 10.8836627922639,
+      "p_value": 0.151953612444658
+    }
+  }
+}

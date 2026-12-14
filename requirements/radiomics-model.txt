@@ -1,0 +1,5 @@
+-r ../requirements.txt
+xgboost==3.2.0
+lightgbm==4.6.0
+neuroCombat==0.2.12
+shap==0.46.0

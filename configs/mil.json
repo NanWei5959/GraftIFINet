@@ -1,0 +1,17 @@
+{
+  "models": ["2D", "MIL16", "3D"],
+  "split_csv": "splits/patient_split.csv",
+  "mil16_npz": "features/mil16_resnet34_slices.npz",
+  "features_3d_csv": "features/3d_resnet34_imagelevel_pretrained_gap_features.csv",
+  "rounds": 20,
+  "validation_quota": [6, 4],
+  "split_seed": 41,
+  "initial_seed": 41,
+  "learning_rate": 0.003,
+  "weight_decay": 0.001,
+  "max_epochs": 300,
+  "patience": 30,
+  "attention_components": 16,
+  "attention_hidden": 8,
+  "feature_dropout": 0.0
+}

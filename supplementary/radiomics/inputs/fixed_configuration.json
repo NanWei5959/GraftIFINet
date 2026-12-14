@@ -1,0 +1,9 @@
+{
+  "feature_selection": {
+    "pvalue_threshold": 0.05,
+    "spearman_threshold": 0.9,
+    "spearman_topn": 30,
+    "mrmr_n_features": 10,
+    "lasso_cv": 10
+  }
+}

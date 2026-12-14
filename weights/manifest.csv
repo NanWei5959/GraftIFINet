@@ -1,0 +1,9 @@
+filename,role,included,architecture,modality,source,sha256
+torchvision_resnet34_imagenet1k_v1.pth,frozen_encoder,false,resnet34,2D/MIL16,torchvision IMAGENET1K_V1,
+medicalnet_resnet34_23datasets.pth,frozen_encoder,false,resnet34,3D,Tencent MedicalNet 23datasets,
+trained/MIL16_ResNet34.joblib,trained_model,true,GatedMILClassifier (20-round ensemble),MIL16,Study training cohort (sanitized),7cf2c9eefa166fd068a7c1068df60ed2b46e3c7b1210f8d768292900069eaef9
+trained/2D_ResNet34.joblib,trained_model,true,Linear head (20-round ensemble),2D,Study training cohort (sanitized),15d0a3dc163b2fe030e207c0596545f20f56520e7a7222bbd35da10e2ef0f63c
+trained/3D_ResNet34.joblib,trained_model,true,Linear head (20-round ensemble),3D,Study training cohort (sanitized),9dc48fd4e99e13e4a0144ea49a131178b9dec22c0f11f3a4b2aefeb53fde2995
+trained/radiomics_random_forest.joblib,trained_model,true,RandomForestClassifier + StandardComBat (5 features),3D Radiomics,Study training cohort (sanitized),b699f9aabdd4d9f0e1af2312cfee88c95d0e5e291a71c32d9ab66910b8ff4189
+trained/semantic_firth.json,trained_model,true,Multivariable Firth logistic regression (2 features),Semantic CT,Study training cohort (sanitized),46c37ab7a4c0bdc4093d02f5062deedd55c13e4f8bc7d2f9f4ac50c3fe754c65
+trained/clinical_firth.json,trained_model,true,Univariable Firth logistic regression (MELD),Clinical,Study training cohort (sanitized),3e39fa5d9e1f64d2aea5a9c04f36599821e486f6318c1bd01dba1d119f5bf289

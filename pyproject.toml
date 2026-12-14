@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fungal-ct-mil"
+version = "0.1.0"
+description = "Identification of Invasive Fungal Infections Before Liver Retransplantation at CT Using Multiple-Instance Learning"
+requires-python = ">=3.10,<3.13"
+dependencies = ["numpy==1.26.4", "pandas==2.3.1", "scipy==1.13.1", "scikit-learn==1.4.2", "joblib==1.4.2", "torch==2.5.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,45 @@
+# PyRadiomics 3.0.1 settings for paired-reader radiomic feature extraction.
+# Input volumes: 1 x 1 x 1 mm^3 isotropic portal venous phase CT clipped to [-100, 200] HU (native Hounsfield units).
+imageType:
+  Original: {}
+  LoG:
+    sigma: [1.0, 2.0, 3.0]
+  Wavelet: {}
+
+featureClass:
+  shape:
+  firstorder:
+  glcm:
+    - Autocorrelation
+    - JointAverage
+    - ClusterProminence
+    - ClusterShade
+    - ClusterTendency
+    - Contrast
+    - Correlation
+    - DifferenceAverage
+    - DifferenceEntropy
+    - DifferenceVariance
+    - JointEnergy
+    - JointEntropy
+    - Imc1
+    - Imc2
+    - Idm
+    - Idmn
+    - Id
+    - Idn
+    - InverseVariance
+    - MaximumProbability
+    - SumEntropy
+    - SumSquares
+  glrlm:
+  glszm:
+  gldm:
+  ngtdm:
+
+setting:
+  normalize: false
+  padDistance: 10
+  correctMask: true
+  binWidth: 5
+  voxelArrayShift: 1000

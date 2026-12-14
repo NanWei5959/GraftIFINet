@@ -1,0 +1,30 @@
+{
+  "model": "Clinical_Firth",
+  "method": "Firth penalized logistic regression (logistf, pl=TRUE)",
+  "screening_rule": "Univariable Firth P < 0.05 on training cohort among objective preoperative clinical variables (excluding MELD components for collinearity and preoperative fungal suspicion for incorporation bias)",
+  "formula": "P(IFI) = 1 / (1 + exp(-(intercept + beta_meld * MELD)))",
+  "threshold": 0.481656708599227,
+  "features": [
+    "MELD"
+  ],
+  "coefficients": {
+    "(Intercept)": {
+      "feature": "Intercept",
+      "beta": 1.84176722309164,
+      "se": 0.892675212353185,
+      "odds_ratio": 6.30767548692179,
+      "ci95_lower": 1.17655510890551,
+      "ci95_upper": 41.6169887064817,
+      "p_value": 0.0310996117524461
+    },
+    "meld": {
+      "feature": "MELD score at retransplantation (per point)",
+      "beta": -0.078579599204008,
+      "se": 0.0321059050406116,
+      "odds_ratio": 0.924428473232239,
+      "ci95_lower": 0.863790149829352,
+      "ci95_upper": 0.981710060902002,
+      "p_value": 0.0096200750879929
+    }
+  }
+}
